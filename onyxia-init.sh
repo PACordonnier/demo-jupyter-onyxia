@@ -7,6 +7,6 @@ pip install --no-cache-dir -r requirements.txt
 mkdir -p data results
 
 # Copier le jeu de données dans le conteneur
-mc cp s3/pacordonnier/yellow_tripdata_2024-05.parquet data/yellow-taxi.parquet
+aws s3 cp s3://user-pacordonnier/yellow_tripdata_2024-05.parquet data/yellow-taxi.parquet
 
 # Si vous avez besoin de faire d'autres initialisations, vous pouvez le faire ici
